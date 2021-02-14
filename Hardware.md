@@ -1,0 +1,1 @@
+* Linear Motor: https://www.digikey.com/en/products/detail/delta-electronics/DSTL-0829-12/5213977
