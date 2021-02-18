@@ -5,5 +5,5 @@ Some Reference Designs:
 * [Self Balancing Gyroscopic Camera](https://www.youtube.com/watch?v=cjV-yDNdeOI)
 * [Hopping and Balancing robot](https://www.youtube.com/watch?v=LKCBPQs56aY)
 * [Self Balancing Stick](https://www.youtube.com/watch?v=woCdjbsjbPg)
-* [Flying Pendulum Drone](https://www.youtube.com/watch?v=4kfBEaTncjI)
+* [Flywheel Drone](https://www.youtube.com/watch?v=4kfBEaTncjI)
 
